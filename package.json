@@ -1,24 +1,26 @@
 {
-  "name": "cp-sp",
+  "name": "civicspace-client",
+  "private": true,
   "version": "1.0.0",
-  "description": "",
-  "main": "server/index.js",
+  "type": "module",
   "scripts": {
-    "server": "node server/index.js",
-    "client": "npm --prefix client run dev",
-    "build": "npm --prefix client run build",
-    "start": "node server/index.js"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "bcryptjs": "^3.0.3",
-    "cors": "^2.8.6",
-    "express": "^5.3.0",
-    "jsonwebtoken": "^9.0.3",
-    "multer": "^2.5.0",
-    "qrcode": "^1.5.4"
+    "chart.js": "^4.4.6",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "vite": "^5.4.11"
   }
 }
